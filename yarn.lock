@@ -6916,7 +6916,7 @@ __metadata:
     golgoth: "npm:4.1.1"
     minimatch: "npm:11.0.10"
     minimist: "npm:1.2.8"
-    unbash: "npm:6.0.5"
+    unbash: "npm:6.0.6"
   bin:
     solkan: ./bin/solkan
   languageName: unknown
@@ -7439,10 +7439,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"unbash@npm:6.0.5":
-  version: 6.0.5
-  resolution: "unbash@npm:6.0.5"
-  checksum: 10c0/b541f4a45fb2fe6bdf84ec14408bfaa0449a5f3c4c4e46f20cfaa7ce133d640961429eed034e0f14dbe81a47424af3f8f17b542ffb02171cf2d5591ed1302eae
+"unbash@npm:6.0.6":
+  version: 6.0.6
+  resolution: "unbash@npm:6.0.6"
+  checksum: 10c0/bf2d1faf486c6b7050467917059ad6bee5b4cb35b93d2668d9437b374f0802169555bfb79a256422feb61da038054d92647711a9e3882d745a2a45ca3c808841
   languageName: node
   linkType: hard
 
