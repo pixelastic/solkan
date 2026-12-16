@@ -1,3 +1,12 @@
+## v0.15.1
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.15.0...v0.15.1)
+
+### Bug Fixes
+
+- **helpers:** Fix error when git command contained redirections
+  ([3306c1d](https://github.com/pixelastic/solkan/commit/3306c1d))
+
 ## v0.15.0
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.14.1...v0.15.0)
