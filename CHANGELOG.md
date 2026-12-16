@@ -1,3 +1,12 @@
+## v0.15.0
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.14.1...v0.15.0)
+
+### Features
+
+- **parser:** Add support for extracting script -c commands
+  ([c5c4acd](https://github.com/pixelastic/solkan/commit/c5c4acd))
+
 ## v0.14.1
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.14.0...v0.14.1)
