@@ -41,6 +41,10 @@ command
 and never listed among the **simple commands**: `:`, `true`, `false`, `break`,
 `continue` and `return`. _Avoid_: shell builtin, no-op, token, keyword
 
+**Function call**: A **simple command** whose **command name** is a function
+that the **command line** defines. Solkan drops it and validates the function
+body instead. _Avoid_: custom command
+
 **Allow list**: The list of **allow patterns** that defines what Solkan allows.
 _Avoid_: whitelist, allowed commands
 
@@ -64,6 +68,7 @@ applied before validation. _Avoid_: replace list, rename map
   limit.
 - A **simple command** whose **command name** is a **syntax word** is dropped
   from the **simple commands**.
+- A **function call** is dropped from the **simple commands**.
 - An **allow list** has zero or more **allow patterns**.
 - A **command line** is allowed when every one of its **simple commands**
   matches an **allow pattern**.

@@ -134,6 +134,11 @@ Solkan parses and validates the following structures:
 - `time echo hello` - timing prefix
 - `xargs grep pattern` - xargs command extraction
 - `sh -c 'echo hello && git status'` - shell command strings
+- `if`, `case`, `select`, `{ …; }`, `( … )`, `coproc` and `[[ … ]]` - their
+  inner commands are validated
+- `w() { git status; }; w` - function definition and call
+  - Validates: `git status`
+  - Every call to a defined function is allowed, whatever its scope or position
 - `echo $(git status)` - command substitution
   - Validates: `echo $(git status)`, `git status`
 - `` echo `git status` `` - command substitution with backticks
