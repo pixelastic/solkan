@@ -1,3 +1,12 @@
+## v0.16.0
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.15.1...v0.16.0)
+
+### Features
+
+- **parser:** Validate compound commands and function bodies
+  ([2287b40](https://github.com/pixelastic/solkan/commit/2287b40))
+
 ## v0.15.1
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.15.0...v0.15.1)
