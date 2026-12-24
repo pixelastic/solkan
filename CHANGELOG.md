@@ -1,3 +1,12 @@
+## v0.16.1
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.16.0...v0.16.1)
+
+### Bug Fixes
+
+- **shell-parser:** Ignore redirections when extracting sh/script -c commands
+  ([5eadd04](https://github.com/pixelastic/solkan/commit/5eadd04))
+
 ## v0.16.0
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.15.1...v0.16.0)
