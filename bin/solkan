@@ -74,6 +74,7 @@ async function main() {
       isAllowed: result.isAllowed,
       allowed: result.commands.allowed,
       rejected: result.commands.rejected,
+      parseError: result.parseError,
     };
     isAllowed = result.isAllowed;
   }
