@@ -1,3 +1,12 @@
+## v0.17.0
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.16.1...v0.17.0)
+
+### Features
+
+- **parser:** Validate code run by zsh glob qualifiers and reject unparseable
+  input ([8d40544](https://github.com/pixelastic/solkan/commit/8d40544))
+
 ## v0.16.1
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.16.0...v0.16.1)
