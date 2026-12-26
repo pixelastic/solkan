@@ -1,3 +1,12 @@
+## v0.18.0
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.17.0...v0.18.0)
+
+### Features
+
+- **parser:** Support zsh path alternation in command lines
+  ([67da1f2](https://github.com/pixelastic/solkan/commit/67da1f2))
+
 ## v0.17.0
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.16.1...v0.17.0)
