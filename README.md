@@ -135,6 +135,7 @@ Solkan parses and validates the following structures:
 - `xargs grep pattern` - xargs command extraction
 - `sh -c 'echo hello && git status'` - shell command strings
 - `ls *(.om)` - zsh glob qualifiers, including the code they run
+- `ls a/(x|y)` - zsh path alternation of plain names, except in a command name
 - `if`, `case`, `select`, `{ …; }`, `( … )`, `coproc` and `[[ … ]]` - their
   inner commands are validated
 - `w() { git status; }; w` - function definition and call
