@@ -1,3 +1,12 @@
+## v0.19.0
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.18.0...v0.19.0)
+
+### Features
+
+- **parser:** Accept zsh groups without a semicolon before the closing brace
+  ([a5eea5b](https://github.com/pixelastic/solkan/commit/a5eea5b))
+
 ## v0.18.0
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.17.0...v0.18.0)
