@@ -1,3 +1,12 @@
+## v0.19.1
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.19.0...v0.19.1)
+
+### Bug Fixes
+
+- **zsh-globs:** Extract code from qualifiers on literal paths
+  ([227fcdf](https://github.com/pixelastic/solkan/commit/227fcdf))
+
 ## v0.19.0
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.18.0...v0.19.0)
