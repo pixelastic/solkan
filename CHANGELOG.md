@@ -1,3 +1,11 @@
+## v0.19.2
+
+[compare changes](https://github.com/pixelastic/solkan/compare/v0.19.1...v0.19.2)
+
+## Fix
+
+- More handling of zsh modifier special cases
+
 ## v0.19.1
 
 [compare changes](https://github.com/pixelastic/solkan/compare/v0.19.0...v0.19.1)
